@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="title desc">
+<title id="title">Bill Marlon</title><desc id="desc">AI applications, real-time interfaces, and 3D tooling.</desc>
+<rect width="1200" height="240" rx="24" fill="#101722"/>
+<path d="M3 36v168" stroke="#74e0ce" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="#376373" stroke-width="2"><path d="M815 169l99-49 100 49-100 49zM815 129l99-49 100 49-100 49zM815 89l99-49 100 49-100 49z"/><path d="M914 40v178m-99-129v80m199-80v80m0-40h55l27-27h56m-138 56h55l27 27h56"/></g>
+<g fill="#74e0ce"><circle cx="914" cy="40" r="5"/><circle cx="1014" cy="129" r="5"/><circle cx="1152" cy="102" r="4"/><circle cx="1152" cy="185" r="4"/></g>
+<text x="56" y="71" fill="#74e0ce" font-family="monospace" font-size="22" letter-spacing="4">ENGINEERING PORTFOLIO</text>
+<text x="54" y="142" fill="#f0f6fc" font-family="system-ui,sans-serif" font-size="68" font-weight="700">Bill Marlon</text>
+<text x="57" y="193" fill="#adbccf" font-family="system-ui,sans-serif" font-size="26">AI applications · Real-time interfaces · 3D tooling</text>
+</svg>
