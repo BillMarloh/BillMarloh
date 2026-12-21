@@ -1,22 +1,24 @@
+![Bill Marlon — AI applications, real-time interfaces, and 3D tooling](https://raw.githubusercontent.com/BillMarloh/BillMarloh/main/profile-banner.svg)
+
 # Bill Marlon
 
-I build AI applications, real-time interfaces, and tools for working with 3D data.
+I build AI applications and full-stack tools where the result needs to be inspectable, not just plausible.
 
-## Selected work
+## Featured build · [Mold Library RAG Agent](https://github.com/BillMarloh/moldlibrary-agent)
 
-### [Mold Library RAG Agent](https://github.com/BillMarloh/moldlibrary-agent)
+A local prototype for finding 3D molds from natural-language requests. **A plausible recommendation is useless if the part doesn't fit.** The agent separates hard constraints, such as dimensions and material, from semantic search and can return no match rather than forcing a result.
 
-A local prototype for finding 3D molds from natural-language requests. Dimensions and material are treated as hard constraints, not just search keywords. When nothing fits, the agent can say so instead of forcing a recommendation.
+```text
+Request → hard constraints → retrieval → recommendation or no match
+```
 
-**Built with:** Python, FastAPI, LangGraph, ChromaDB, and Next.js. The repository includes setup instructions and development-set evaluations.
+[Source and local setup](https://github.com/BillMarloh/moldlibrary-agent) · [50 hand-labeled development queries](https://github.com/BillMarloh/moldlibrary-agent/blob/main/data/retrieval_eval.json), including 8 no-exact-match cases. This is a development set, not a production benchmark.
 
-### [DocForge / BM-DocShift](https://github.com/BillMarloh/BM-DocShift)
+## More projects
 
-A Windows document-conversion tool with a web interface. It supports batch ZIP conversion and uses different conversion engines for Word, PDF, HTML, and Markdown workflows.
+- **[DocForge / BM-DocShift](https://github.com/BillMarloh/BM-DocShift)** — A Windows document conversion tool with a web UI, batch ZIP support, and format-specific conversion engines.
+- **[EVDH](https://github.com/BillMarloh/EVDH)** — A TypeScript video-download app built around `yt-dlp`.
 
-## Engineering interests
+**Tools I reach for:** Python, FastAPI, LangGraph, React, TypeScript, and Three.js.
 
-- AI workflows with explicit constraints, human review, and testable failure cases
-- Real-time dashboards, 3D visualization, and desktop tooling
-
-Open to AI application and full-stack engineering opportunities, including remote work.
+Open to AI application and full-stack engineering roles, including remote work.
